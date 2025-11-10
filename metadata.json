@@ -1,0 +1,5 @@
+{
+  "name": "Panel de Gestión de Casos de Tránsito",
+  "description": "Un panel inteligente para el seguimiento de casos de accidentes de tránsito. Gestiona el estado de cada caso, agenda citas, coordina tareas como recordatorios y solicitudes de transporte, y optimiza el flujo de trabajo del estudio jurídico desde el contacto inicial hasta la confirmación del cliente.",
+  "requestFramePermissions": []
+}
